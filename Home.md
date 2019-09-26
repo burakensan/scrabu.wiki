@@ -1,0 +1,2 @@
+Ideas:
+* The time of an event differs from the time of entering the event in the system. We should find out how much they differ. For this we could revisit a list of shipment numbers in a frequent interval of 1 minute or even less and then save the time of event and also the time that the event was registered to the system. In this way we will have maximum error of 1 minutes and we can understand if the registration of events and real event time differ much from each other.
